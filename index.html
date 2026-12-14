@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Модуль — ремонт и оценка электроники</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Сравните примерную стоимость ремонта и цену выкупа смартфона, ноутбука, планшета или умных часов. Демонстрационная версия.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="preload" href="onest-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Модуль, на главную"><img src="mark.svg" width="74" height="48" alt="">Модуль</a>
+    <nav id="navigation" aria-label="Главное меню">
+      <button data-go="repair">Ремонт</button>
+      <button data-go="sale">Оценка</button>
+      <a href="#how">Как это работает</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <button class="contact" data-go="contact">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.6 2.5a1.8 1.8 0 0 1 2.6.1l3 3.6a1.9 1.9 0 0 1-.2 2.5L8.4 10a14.5 14.5 0 0 0 5.7 5.7l1.5-1.6a1.8 1.8 0 0 1 2.4-.2l3.5 3a1.8 1.8 0 0 1 .1 2.6l-1.5 1.6c-1.8 1.7-6.1.5-11.9-5.3S1 5.7 2.9 4z"/></svg>Связаться
+    </button>
+    <button class="menu" aria-label="Меню" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+<section class="hero" aria-labelledby="headline">
+  <div class="wrap stage">
+    <div class="intro">
+      <h1 id="headline">Ремонт и оценка<br><span>электроники</span></h1>
+      <p>Узнайте, сколько стоит ремонт или за&nbsp;сколько можно продать устройство.</p>
+      <div class="actions">
+        <button class="btn" data-go="repair">Рассчитать ремонт</button>
+        <button class="btn alt" data-go="sale">Оценить технику</button>
+      </div>
+    </div>
+    <div class="hardware" role="group" aria-label="Выберите деталь смартфона для расчёта ремонта">
+      <img src="phone.webp" alt="Разобранный смартфон с экраном, аккумулятором, камерой и разъёмом" width="1536" height="1024" fetchpriority="high">
+      <button class="hotspot display" data-part="0" aria-label="Рассчитать замену экрана"><span>Экран</span></button>
+      <button class="hotspot lens" data-part="2" aria-label="Рассчитать замену камеры"><span>Камера</span></button>
+      <button class="hotspot cell" data-part="1" aria-label="Рассчитать замену аккумулятора"><span>Аккумулятор</span></button>
+      <button class="hotspot port" data-part="3" aria-label="Рассчитать замену разъёма зарядки"><span>Разъём зарядки</span></button>
+    </div>
+  </div>
+</section>
+<section class="wrap devices" id="devices" aria-labelledby="device-title">
+  <h2 id="device-title">Выберите устройство</h2>
+  <div class="categories">
+    <button class="device phone" data-device="0">Смартфоны</button>
+    <button class="device laptop" data-device="1">Ноутбуки</button>
+    <button class="device tablet" data-device="2">Планшеты</button>
+    <button class="device watch" data-device="3">Часы</button>
+  </div>
+</section>
+<section class="explain" id="how" aria-labelledby="how-title">
+  <div class="wrap split">
+    <div>
+      <h2 id="how-title">Как это работает</h2>
+      <ol class="steps">
+        <li><h3>Выберите модель</h3><p>Укажите устройство и расскажите, что с ним случилось.</p></li>
+        <li><h3>Сравните суммы</h3><p>Посмотрите, сколько может стоить ремонт и за сколько можно продать технику как есть.</p></li>
+        <li><h3>Примите решение</h3><p>После диагностики мастер назовёт точную сумму. Вы решите, ремонтировать устройство или продать.</p></li>
+      </ol>
+    </div>
+    <div class="comparison">
+      <h3>iPhone 15 с разбитым экраном</h3>
+      <p>Пример расчёта в белорусских рублях</p>
+      <dl class="amounts">
+        <div><dt>Замена экрана с работой</dt><dd id="repair-example">390 BYN</dd></div>
+        <div><dt>Выкуп без ремонта</dt><dd id="sale-example">840–960 BYN</dd></div>
+      </dl>
+      <button class="btn" data-go="example">Посмотреть смету</button>
+    </div>
+  </div>
+</section>
+<section class="wrap split faq" id="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Частые вопросы</h2>
+  <div>
+    <details><summary>Чем смета отличается от оценки для продажи?</summary><p>В смете указано, сколько вы заплатите за запчасти и работу. Оценка для продажи показывает, сколько вы можете получить за устройство в его текущем состоянии.</p></details>
+    <details><summary>Зачем нужна диагностика?</summary><p>У одной неисправности бывает несколько причин. Например, смартфон может не заряжаться из-за кабеля, разъёма или аккумулятора. После проверки станет ясно, что требуется заменить.</p></details>
+    <details><summary>Можно ли продать технику с повреждениями?</summary><p>Да, в калькуляторе можно выбрать повреждение и посмотреть примерную цену выкупа без ремонта. Итоговая сумма зависит от состояния экрана, корпуса и внутренних компонентов.</p></details>
+    <details><summary>Как подготовить технику к осмотру?</summary><p>Если устройство включается, сделайте резервную копию важных данных. Запишите, когда проявляется неисправность. Если проблема с зарядкой, возьмите с собой кабель и блок питания.</p></details>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap closing">
+    <a class="brand" href="#top"><img src="mark.svg" width="74" height="48" alt="">Модуль</a>
+    <p>Демонстрационная версия. Цены условные, заявки не отправляются.</p>
+    <button class="btn alt" data-go="contact">Связаться</button>
+  </div>
+</footer>
+<dialog id="flow" aria-labelledby="flow-title">
+  <div class="dialog-body">
+    <button type="button" class="close" aria-label="Закрыть" data-action="close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14m0-14L5 19"/></svg></button>
+    <div id="panel"></div>
+  </div>
+</dialog>
+<script src="app.js"></script>
+</body></html>
